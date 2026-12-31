@@ -81,10 +81,10 @@ Les données proviennent de plusieurs sources clients et financières. Elles inc
 
 * Python 3.x
 * Pandas, NumPy, Scikit-learn, XGBoost, LightGBM
-* Streamlit / Dash / Bokeh (dashboard interactif)
+* Streamlit (dashboard interactif)
 * Evidently (Data Drift)
 * MLflow (tracking des modèles et expérimentations)
-* Plateforme cloud : Heroku / Azure / PythonAnywhere
+* Plateforme cloud : Render
 
 ---
 
